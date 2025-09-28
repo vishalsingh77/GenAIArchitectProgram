@@ -1,0 +1,26 @@
+rank|course_id|title|score|relevance|Query_id|Query_text
+1|C016|Python Programming for Data Science|0.7649033069610596|High|1|I’ve completed the ‘Python Programming for Data Science’ course and enjoy data visualization. What should I take next?
+2|C017|R Programming and Statistical Analysis|0.542531430721283|Medium|1|I’ve completed the ‘Python Programming for Data Science’ course and enjoy data visualization. What should I take next?
+3|C014|Data Visualization with Tableau|0.4650169312953949|Low|1|I’ve completed the ‘Python Programming for Data Science’ course and enjoy data visualization. What should I take next?
+4|C011|Big Data Analytics with Spark|0.4451398551464081|Low|1|I’ve completed the ‘Python Programming for Data Science’ course and enjoy data visualization. What should I take next?
+5|C001|Foundations of Machine Learning|0.41467157006263733|Low|1|I’ve completed the ‘Python Programming for Data Science’ course and enjoy data visualization. What should I take next?
+1|C007|Cloud Computing with Azure|0.5963134765625|Medium|2|I know Azure basics and want to manage containers and build CI/CD pipelines. Recommend courses
+2|C009|Containerization with Docker and Kubernetes|0.5356712937355042|Medium|2|I know Azure basics and want to manage containers and build CI/CD pipelines. Recommend courses
+3|C008|DevOps Practices and CI/CD|0.4733366370201111|Low|2|I know Azure basics and want to manage containers and build CI/CD pipelines. Recommend courses
+4|C006|Data Engineering on AWS|0.38997066020965576|Low|2|I know Azure basics and want to manage containers and build CI/CD pipelines. Recommend courses
+5|C010|APIs and Microservices Architecture|0.37516725063323975|Low|2|I know Azure basics and want to manage containers and build CI/CD pipelines. Recommend courses
+1|C025|MLOps: Productionizing Machine Learning|0.5673260688781738|Medium|3|My background is in ML fundamentals; I’d like to specialize in neural networks and production workflows
+2|C002|Deep Learning with TensorFlow and Keras|0.47388601303100586|Low|3|My background is in ML fundamentals; I’d like to specialize in neural networks and production workflows
+3|C001|Foundations of Machine Learning|0.4022441506385803|Low|3|My background is in ML fundamentals; I’d like to specialize in neural networks and production workflows
+4|C005|Reinforcement Learning Basics|0.3609020709991455|Low|3|My background is in ML fundamentals; I’d like to specialize in neural networks and production workflows
+5|C004|Computer Vision and Image Processing|0.35021740198135376|Low|3|My background is in ML fundamentals; I’d like to specialize in neural networks and production workflows
+1|C009|Containerization with Docker and Kubernetes|0.727331280708313|High|4|I want to learn to build and deploy microservices with Kubernetes—what courses fit best?
+2|C010|APIs and Microservices Architecture|0.5360274314880371|Medium|4|I want to learn to build and deploy microservices with Kubernetes—what courses fit best?
+3|C007|Cloud Computing with Azure|0.47740980982780457|Low|4|I want to learn to build and deploy microservices with Kubernetes—what courses fit best?
+4|C025|MLOps: Productionizing Machine Learning|0.42465320229530334|Low|4|I want to learn to build and deploy microservices with Kubernetes—what courses fit best?
+5|C002|Deep Learning with TensorFlow and Keras|0.36620354652404785|Low|4|I want to learn to build and deploy microservices with Kubernetes—what courses fit best?
+1|C023|Blockchain Technology and Smart Contracts|0.6571853756904602|Medium|5|I’m interested in blockchain and smart contracts but have no prior experience. Which courses do you suggest?
+2|C010|APIs and Microservices Architecture|0.2872280776500702|Low|5|I’m interested in blockchain and smart contracts but have no prior experience. Which courses do you suggest?
+3|C005|Reinforcement Learning Basics|0.2851788401603699|Low|5|I’m interested in blockchain and smart contracts but have no prior experience. Which courses do you suggest?
+4|C021|Cybersecurity Fundamentals|0.2793933153152466|Low|5|I’m interested in blockchain and smart contracts but have no prior experience. Which courses do you suggest?
+5|C022|Internet of Things (IoT) Development|0.26879459619522095|Low|5|I’m interested in blockchain and smart contracts but have no prior experience. Which courses do you suggest?
